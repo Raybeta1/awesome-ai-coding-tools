@@ -67,6 +67,7 @@ AI is transforming how we write code. This list tracks the best tools to superch
 
 - [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) - Terminal-based AI agent for coding tasks.
 - [Open Interpreter](https://openinterpreter.com/) - Natural language interface for your computer in the terminal.
+- [ProPR](https://propr.dev/) - Schedules isolated parallel coding jobs and opens reviewable GitHub PRs.
 - [GPT-Pilot](https://github.com/Pythagora-io/gpt-pilot) - Build entire apps from scratch using AI.
 - [Smol Developer](https://github.com/smol-ai/developer) - AI developer agent that builds entire projects.
 - [Fabric](https://github.com/danielmiessler/fabric) - AI augmentation patterns for common tasks.
