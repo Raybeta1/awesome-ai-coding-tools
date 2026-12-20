@@ -42,6 +42,7 @@ AI is transforming how we write code. This list tracks the best tools to superch
 - [Continue](https://continue.dev/) - Open-source autopilot for VS Code and JetBrains. Bring your own model.
 - [Mentat](https://mentat.ai/) - AI coding assistant that edits multiple files and runs commands.
 - [PearAI](https://trypear.ai/) - Open-source AI code editor with multiple model support.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Code Review & QA
 
